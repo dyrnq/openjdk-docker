@@ -5,8 +5,8 @@ Only build openjdk8 with debian trixie version. see [Dockerfile](https://github.
 e.g.
 
 ```bash
-docker pull adoptopenjdk/openjdk8:jdk8u512-b09-debian
-docker pull dyrnq/openjdk8:jdk8u512-b09-debian
+docker pull adoptopenjdk/openjdk8:jdk8u514-b01-debian
+docker pull dyrnq/openjdk8:jdk8u514-b01-debian
 ```
 
 tags
@@ -36,6 +36,7 @@ dyrnq/openjdk8:jdk8u492-b09-debian
 dyrnq/openjdk8:jdk8u502-b07-debian
 dyrnq/openjdk8:jdk8u504-b01-debian
 dyrnq/openjdk8:jdk8u512-b09-debian
+dyrnq/openjdk8:jdk8u514-b01-debian
 ### JRE
 dyrnq/openjdk8:jre8u302-b08-debian
 dyrnq/openjdk8:jre8u312-b07-debian
@@ -61,6 +62,7 @@ dyrnq/openjdk8:jre8u492-b09-debian
 dyrnq/openjdk8:jre8u502-b07-debian
 dyrnq/openjdk8:jre8u504-b01-debian
 dyrnq/openjdk8:jre8u512-b09-debian
+dyrnq/openjdk8:jre8u514-b01-debian
 ```
 
 
