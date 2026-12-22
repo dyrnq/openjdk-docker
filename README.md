@@ -2,10 +2,16 @@
 
 Only build openjdk8 with debian trixie version. see [Dockerfile](https://github.com/dyrnq/openjdk-docker/blob/main/8/jdk/debian/Dockerfile.hotspot.releases.full)
 
+> **Note**
+>
+> The upstream [`adoptopenjdk/openjdk8`](https://github.com/AdoptOpenJDK/openjdk-docker)
+> images were deprecated after 2021-08-25 and stopped at **8u292-b10** (April 2021 CPU),
+> built on Debian buster.
+> This project continues from the very next release — **8u302-b08** — on Debian trixie.
+
 e.g.
 
 ```bash
-docker pull adoptopenjdk/openjdk8:jdk8u514-b01-debian
 docker pull dyrnq/openjdk8:jdk8u514-b01-debian
 ```
 
